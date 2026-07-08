@@ -11,6 +11,6 @@ namespace MVPInterfaces
 
     public interface IShopView
     {
-        event Action OnBuySwordClicked;
+        event Action OnSpendButtonClicked;
     }
 }

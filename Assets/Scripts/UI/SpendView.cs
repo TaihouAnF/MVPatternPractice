@@ -1,8 +1,9 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System;
+using MVPInterfaces;
 
-public class SpendView : MonoBehaviour
+public class SpendView : MonoBehaviour, IShopView
 {
     public Button SpendButton;
     public event Action OnSpendButtonClicked;

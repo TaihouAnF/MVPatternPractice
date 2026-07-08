@@ -1,8 +1,9 @@
 using UnityEngine;
 using UnityEngine.UI;
 using System;
+using MVPInterfaces;
 
-public class CoinView : MonoBehaviour {
+public class CoinView : MonoBehaviour, ICoinView {
     
     public Text CoinText;
     public Button MineButton;   // Use to mine and add coins
@@ -17,7 +18,7 @@ public class CoinView : MonoBehaviour {
         MineButton?.onClick.RemoveListener(HandleMineButtonClicked);
     }
 
-    public void UpdateCoinText(int currentGold) => CoinText.text = "金币: " + currentGold.ToString();
+    public void SetGoldText(string text) => CoinText.text = text;
 
     private void HandleMineButtonClicked() => OnMineButtonClicked?.Invoke();
 }
